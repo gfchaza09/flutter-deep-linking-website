@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.gabrielchazarreta.miscelaneos",
+      "sha256_cert_fingerprints": [
+        "A0:18:79:BD:56:44:F7:08:12:FD:F4:69:BC:BF:E6:22:7F:28:4A:02:95:68:30:48:33:02:FA:32:37:C8:6E:24"
+      ]
+    }
+  }
+]
